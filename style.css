@@ -1,0 +1,174 @@
+body{
+margin:0;
+  font-family: "Roboto", sans-serif;
+  
+}
+.header{
+background-color:#152a5b;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 25px;
+
+}
+.logo{
+    width: 100px;
+}
+.header-link a{
+    color: white;
+    padding: 5px 15px;
+    text-decoration: none;
+    border-radius: 30px;
+}
+.header-link a:hover{
+  background-color: #19316b;
+}
+.header-link button{
+    background-color: #8ea7e5;
+    padding: 0px 25px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    transition: background-color 0.3s ease
+}
+.header-link button:hover{
+    background-color: #9eb3e9;
+}
+.text{
+  width: 750px;
+}
+.loding{
+  background-color:#152a5b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  color:white;
+ border-radius: 0px 0px 50px 50px;
+}
+.loding .text span {
+  position: relative;
+  top: -150px;   /* غيّر الرقم حسب ما تريد */
+  display: block;
+}
+.searching {
+  position: relative;     /* مهم لكي يتمركز الزر داخل الحاوية */
+  width: 350px;           /* عرض خانة البحث */
+}
+
+.searching input {
+  width: 100%;
+  height: 40px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  padding: 0px 15px; /* مساحة من اليمين تكفي للزر */
+}
+
+.searching button {
+  position: absolute;
+  right: -30px;             /* التصاق باليمين داخل الحاوية */
+  top: 50%;
+  transform: translateY(-50%); /* يجعل الزر في وسط الإنبوت */
+  height: 40px;
+  padding: 0 25px;
+  border-radius: 20px;
+  border: none;
+  background-color: #8ea7e5;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease
+}
+.searching button:hover{
+  background-color: #9eb3e9;
+}
+.imager img{
+border-radius: 20px;
+width: 400px;
+}
+.rsmi {
+  text-align: center;     
+  margin-top: 40px;
+}
+.rsmi h1 {
+  padding: 10px 20px;
+  cursor: pointer;
+  display: inline-block;   /* مهم */
+  border-radius: 20px;     /* هنا نضيف الحواف المدورة */
+  transition: background-color 0.3s ease; /* اختياري: يجعل hover سلس */
+}
+
+.rsmi h1:hover {
+  background-color: #ececf1;
+}
+
+.rsmi .items {
+  display: flex;
+  justify-content: center;   /* يجعل الكلمات في المنتصف */
+  gap: 30px;                  /* مسافة بين الكلمات */
+  margin-top: 20px;
+}
+.items p{
+  cursor: pointer;
+  border-radius: 50px;
+  padding: 5px 10px;
+  transition: background-color 0.3s ease
+}
+.items p:hover{
+background-color: #ececf1;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+.card {
+    background: #ccccd6;
+    border: 1px solid #e0e0e0;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+    transition: background-color 0.3s ease
+  
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card h4 {
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
